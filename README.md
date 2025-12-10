@@ -69,3 +69,6 @@ Conference: ICRoM 2025 (accepted)
 ## Summary
 
 This repository presents an end-to-end experimental pipeline for identifying human hand impedance using a Delta-type robot and multi-axis force sensing. It covers robot perturbation control, sensor processing, kinematic derivation, data alignment, least-squares identification, and parameter interpretation, offering a reproducible approach to studying hand dynamics for physical human–robot interaction.
+
+> **Additional Materials**  
+> Researchers who require access to source code, experimental datasets, calibration files, or other supplementary materials associated with this study may contact **Amirhossein Ehsani** at **amirhosseinehsani80@gmail.com**. Relevant resources can be provided upon reasonable request for scholarly and research purposes.
